@@ -20,13 +20,19 @@ Note: This project uses a simulated dataset created for learning and demonstrati
 
 The dataset contains 1,000 records and 6 columns.
 
-Column| Description
-Distance_km| Delivery distance in kilometres
-Weather| Weather condition
-Traffic_Level| Traffic condition
-Preparation_Time_min| Food preparation time
-Courier_Experience_yrs| Courier experience
-Delivery_Time_min| Target variable
+Column- Description
+
+Distance_km- Delivery distance in kilometres
+
+Weather- Weather condition
+
+Traffic_Level- Traffic condition
+
+Preparation_Time_min- Food preparation time
+
+Courier_Experience_yrs- Courier experience
+
+Delivery_Time_min- Target variable
 
 🛠️ Technologies Used
 
