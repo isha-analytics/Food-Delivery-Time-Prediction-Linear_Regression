@@ -19,7 +19,7 @@ MODEL_PATH = BASE_DIR / "food_delivery_model.pkl"
 COLUMNS_PATH = BASE_DIR / "model_columns.pkl"
 
 st.set_page_config(
-    page_title="Food Delivery Intelligence",
+    page_title="Food Delivery Time Prediction",
     page_icon="🚴",
     layout="wide",
     initial_sidebar_state="expanded"
