@@ -60,7 +60,7 @@ st.markdown("""
 
 st.markdown("""
 <div class="hero">
-  <h1>🚴 Food Delivery Intelligence</h1>
+  <h1>🚴 Food Delivery Time Prediction</h1>
   <p>Understand delivery patterns • Compare machine-learning models • Predict delivery time</p>
 </div>
 """, unsafe_allow_html=True)
