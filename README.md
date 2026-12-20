@@ -81,9 +81,13 @@ Best Model
 Ridge Regression was selected as the final model based on the evaluation results.
 
 Metric| Ridge Regression
+
 MAE| 2.7214
+
 MSE| 11.7946
+
 RMSE| 3.4343
+
 R² Score| 0.92759
 
 The model achieved an R² score of approximately 92.76% on the test dataset.
